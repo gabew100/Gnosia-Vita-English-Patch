@@ -15,3 +15,9 @@
 !/tools/normalize_dialogue_ellipses.py
 !/tests/
 !/tests/test_ellipses.py
+!/docs/install.md
+!/tools/verify_tester_zip.py
+!/tests/test_tester_zip.py
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug_report.md
