@@ -1,0 +1,17 @@
+# Only allow the curated release-prep tree.
+*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/docs/
+!/docs/testing.md
+!/docs/tools.md
+!/docs/release-checklist.md
+!/tools/
+!/tools/inventory_unity_sprites.py
+!/tools/extract_unity_graphics.py
+!/tools/extract_unity_textassets.py
+!/tools/extract_gnosia_steam_text.py
+!/tools/normalize_dialogue_ellipses.py
+!/tests/
+!/tests/test_ellipses.py
