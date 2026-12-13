@@ -1,8 +1,8 @@
 # Changelog
 
-## v0.55-rc1 (private tester build)
+## v1
 
-Compared with v0.53:
+This is the same build previously tested as v0.55-rc1. Compared with v0.53:
 
 - Dialogue allows up to 62 characters per line. Names and roles inserted at runtime are wrapped after substitution, and existing English line breaks are kept when they fit.
 - Ellipses are rendered consistently as three periods.

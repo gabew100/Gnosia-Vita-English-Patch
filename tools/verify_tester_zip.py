@@ -1,4 +1,4 @@
-"""Read-only identity and layout check for the Gnosia v0.55-rc1 tester ZIP."""
+"""Read-only identity and layout check for the Gnosia v1 release ZIP."""
 
 from __future__ import annotations
 
@@ -8,7 +8,7 @@ from pathlib import Path
 import stat
 import zipfile
 
-RELEASE_NAME = "Gnosia-English-v0.55-rc1-ux0.zip"
+RELEASE_NAME = "Gnosia-English-v1-ux0.zip"
 SHA256 = "cd31690f544a3f1623afd0391ed18ab9173f71fae68f296aaaed001147bae01d"
 ZIP_SIZE = 22_886_446
 PREFIX = "rePatch/PCSG01277/"

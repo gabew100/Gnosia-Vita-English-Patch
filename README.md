@@ -4,7 +4,7 @@ An English-language rePatch overlay for the Japanese PS Vita release of **GNOSIA
 
 ## Download
 
-Get the patch ZIP from [GitHub Releases](https://github.com/gabew100/Gnosia-Vita-English-Patch/releases), not the green **Code** button. The current release candidate is **v0.55-rc1**. If it isn't listed, it hasn't been published yet.
+Get the patch ZIP from [GitHub Releases](https://github.com/gabew100/Gnosia-Vita-English-Patch/releases), not the green **Code** button. The current release is **[v1](https://github.com/gabew100/Gnosia-Vita-English-Patch/releases/tag/v1)**.
 
 ## Compatibility
 
@@ -16,7 +16,7 @@ Get the patch ZIP from [GitHub Releases](https://github.com/gabew100/Gnosia-Vita
 
 Close the game, back up any existing overlay, and copy the ZIP's `rePatch` folder to the root of `ux0:`. Don't replace the base game's files. See the [full installation, checksum, and rollback instructions](docs/install.md).
 
-## What's new in v0.55-rc1
+## What's new in v1
 
 Long dialogue wraps after character names and roles are inserted, ellipses display consistently, Engineer and Doctor reports keep their last line, and several popups fit their text better. See the [changelog](CHANGELOG.md) for details and known limits.
 

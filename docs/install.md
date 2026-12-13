@@ -1,17 +1,17 @@
 # Install an existing rePatch build
 
-Download the ux0 ZIP from [GitHub Releases](https://github.com/gabew100/Gnosia-Vita-English-Patch/releases) once the release is published. If no download appears, the candidate is still in testing. You need a legitimately owned, installed copy of the original game.
+Download the ux0 ZIP from [GitHub Releases](https://github.com/gabew100/Gnosia-Vita-English-Patch/releases) for v1. You need a legitimately owned, installed copy of the original game.
 
 ## Check compatibility
 
 - Japanese PS Vita edition of Gnosia, title ID `PCSG01277`.
-- Base game version. The v0.55-rc1 tester build wasn't verified with an official game update.
+- Base game version. The v1 build wasn't verified with an official game update.
 - An existing, working rePatch setup. This project does not install or configure rePatch itself.
 
 Check the archive before copying anything:
 
 ```sh
-python tools/verify_tester_zip.py Gnosia-English-v0.55-rc1-ux0.zip
+python tools/verify_tester_zip.py Gnosia-English-v1-ux0.zip
 ```
 
 A matching checksum identifies the known tester build. It does not establish compatibility on a different title ID, update, or emulator.
