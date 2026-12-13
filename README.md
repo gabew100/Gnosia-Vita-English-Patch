@@ -1,13 +1,25 @@
 # Gnosia Vita English Patch
 
-Release preparation and development tools for the English patch for the Japanese PS Vita edition of Gnosia (`PCSG01277`).
+An English-language rePatch overlay for the Japanese PS Vita release of **GNOSIA**. You need a legitimately owned, installed copy of the original game. This patch does not include the base game and cannot run on its own.
 
-**Status: documentation and tools.** The latest tester build is `v0.55-rc1`. This repository does not include a playable patch, the game, or the official English script and art. The tools here can inspect local inputs; they do not yet rebuild the tester ZIP.
+## Download
 
-- [Changes in v0.55-rc1](CHANGELOG.md)
-- [Install and roll back an existing rePatch build](docs/install.md)
-- [Compatibility and test checklist](docs/testing.md)
-- [Local tools](docs/tools.md)
-- [Before publishing](docs/release-checklist.md)
+Get the patch ZIP from [GitHub Releases](https://github.com/gabew100/Gnosia-Vita-English-Patch/releases), not the green **Code** button. The current release candidate is **v0.55-rc1**. If it isn't listed, it hasn't been published yet.
 
-This is an unofficial fan project. Credit for the game and official localization belongs to their respective creators and rights holders.
+## Compatibility
+
+- **Game:** Japanese PS Vita release, title ID `PCSG01277`
+- **Version:** Base game; official updates and other title IDs aren't verified
+- **Setup:** An existing, working rePatch installation on a PS Vita
+
+## Install
+
+Close the game, back up any existing overlay, and copy the ZIP's `rePatch` folder to the root of `ux0:`. Don't replace the base game's files. See the [full installation, checksum, and rollback instructions](docs/install.md).
+
+## What's new in v0.55-rc1
+
+Long dialogue wraps after character names and roles are inserted, ellipses display consistently, Engineer and Doctor reports keep their last line, and several popups fit their text better. See the [changelog](CHANGELOG.md) for details and known limits.
+
+If you hit a bug, [open an issue](https://github.com/gabew100/Gnosia-Vita-English-Patch/issues) with the patch version, title ID, and steps to reproduce. Please don't attach game files or saves.
+
+This is an unofficial fan project. Credit for GNOSIA and its official localization belongs to their respective creators and rights holders.

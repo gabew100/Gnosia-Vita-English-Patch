@@ -1,6 +1,6 @@
 # Install an existing rePatch build
 
-These steps are for an already obtained, authorized copy of the patch. This repository doesn't provide the tester ZIP or a download link.
+Download the ux0 ZIP from [GitHub Releases](https://github.com/gabew100/Gnosia-Vita-English-Patch/releases) once the release is published. If no download appears, the candidate is still in testing. You need a legitimately owned, installed copy of the original game.
 
 ## Check compatibility
 

@@ -1,17 +1,11 @@
-# Before publishing
+# Release checklist
 
-## Documentation and tools
+The downloadable patch belongs in [GitHub Releases](https://github.com/gabew100/Gnosia-Vita-English-Patch/releases). Keep the ZIP out of Git history. The old private development archive stays separate.
 
-The repo can serve as the public documentation for the project without shipping a patch download. Before changing visibility, confirm contributor credits and choose a license for project-owned code. Review the outgoing tree, history, and Releases tab. Do not import private history, game files, tester links, saves, device captures, or credentials.
-
-## Playable download
-
-The tester build already uses rePatch. rePatch is how the Vita loads the overlay; it doesn't remove the actual game files from the ZIP.
-
-- [ ] Confirm redistribution permission for anything packaged, or finish a local builder that takes game inputs from the player and generates the rePatch overlay on their computer.
-- [ ] Verify exact input versions and reproducible output. Existing research tools alone don't rebuild v0.55-rc1. The private build used a Vita executable and official localized text and art; a binary delta is not automatically free of that material.
-- [ ] Freeze a candidate and complete the [physical Vita tests](testing.md).
-- [ ] Review the final asset and checksum without uploading saves, game inputs, or device files.
-- [ ] Get owner approval before making the repository or release public.
-
-The old tester ZIP and its GitHub draft are deliberately separate. There is no public download in this repo.
+- [x] Stage the v0.55-rc1 tester ZIP as a draft prerelease, with its checksum and the supported title ID.
+- [x] Document the base-game requirement, rePatch install steps, and rollback.
+- [ ] Check credits and choose a license for project-owned code. That license does not cover game assets.
+- [ ] Confirm that the files packaged in the public release can be redistributed. Requiring a legitimately owned game is a compatibility requirement, separate from permission to share the contents of the overlay.
+- [ ] Complete remaining [physical Vita tests](testing.md) before calling the build stable.
+- [ ] Review the exact assets, repo visibility, and Git history before publishing. Keep private tester links, original game inputs, saves, and device data out.
+- [ ] Publish and change visibility only after the owner explicitly approves those steps.
